@@ -34,7 +34,7 @@ Corrected URLs or notes:
 | C: GitHub docs at our version tag (optional) | | | | Failed to exexute possibly cos I didn't set up a GH token Repository "JasperFx/wolverine" not found or not accessible |
 
 ## §4 Answer quality (Step 4)
-Score 1–5 (5 = the needed answer is in the top 5 results). Citations: are the URLs real pages? Noise: does "snippet source" text appear?
+**Scale used in this run: 1 = best (the answer is at the top), 5 = worst.** (The template originally said 5 = good; Jason scored 1 = good, and that is how these scores read.) Citations: are the URLs real pages? Noise: does "snippet source" text appear?
 
 | # | Question | A score | B score | C score | Citations OK? | Noise? | Notes |
 |---|---|---|---|---|---|---|---|
